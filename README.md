@@ -27,6 +27,13 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Notification panel widget: what is playing or paused, with play, pause, and stop, on a custom card with the video thumbnail blurred behind it. Turn it off in Settings, App methods, like picture-in-picture
 - Device performance presets: LOW, BALANCED, and HIGH, plus reset to defaults
 - Widgets and picture-in-picture controls, with play, pause, next, and stop
+- Player settings: default quality, playback speed, autoplay, and loop
+- Background audio picks the original-language track when a video has several languages
+- Home mini player: going home keeps the video playing and shrinks it to a small player with play and pause, tap it to go back to the full player
+- Subscriptions badge on the home button shows the live feed count and updates as the feed builds, Following badge shows the full count
+- Search results open full window, related thumbnails show a loading spinner with the percentage while paused, and Past Reports open over the log text in Logs
+- Autoplay from a full-screen video goes full screen again three seconds into the next video
+- Panels block taps, so nothing behind an open panel can be hit, and the mini screen buttons are smaller
 
 ## New illustration art
 
@@ -53,7 +60,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v1.92.apk** from this repo, or from the website
+1. Download **simpletube-v2.1.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -61,22 +68,22 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v1.92
+## v2.1
 
-- Subscriptions load over lightweight RSS instead of full page scrapes, rows stay tappable while loading, and REFRESH only adds videos posted since your last refresh
-- Feed scrollbars sit clear of the row buttons
-- The logo video stops when a panel opens
-- Top toolbar STOP and DOWNLOAD are icon-only
-- Notification panel widget with an on/off toggle, custom card, blurred thumbnail background, and centered play, pause, and stop
-- Audio only and sleep timer banners in the Utilities panel
-- Widget play and resume fixed in picture-in-picture
-- Thumbnail loads skip instead of crashing when the heap is nearly full
-- Device performance presets LOW, BALANCED, and HIGH, plus reset to defaults
-- Batched Takeout import that shows progress as channels are added
-- Glossy red pill buttons, sliders, and toggles
-- CLEAR ALL for the whole Following list, with a confirmation dialog
-- Loading percentage inside the buffering spinners
-- Icon-only pause buttons and top toolbar buttons, and a cleaner mini screen layout
+- History illustration fits its page, with a flat red arrow in place of the crayon-looking one
+- Subscriptions feed no longer scrolls you up while it loads, thumbnails never flash 0%, and the feed preloads on launch
+- Home SUBSCRIPTIONS badge shows the live feed count and updates as the feed builds, home FOLLOWING badge shows the full count
+- Player settings: default quality, playback speed, autoplay, and loop
+- Background audio picks the original-language track when a video has several languages
+- Home badges and the queue badge sit on top of their buttons
+- Queue then watch crash fixed with a heap headroom guard: caches clear before playback when the heap is nearly full, and the launch preload and background fetches back off while a video plays
+- Search results open full window like the other panels
+- Related thumbnails show a loading spinner with the percentage while paused
+- Past Reports open over the log text in Logs, from a button between SAVE LOG and COPY DIAGNOSTICS LOG
+- Autoplay from a full-screen video goes full screen again three seconds into the next video
+- All 13 panels block taps, so nothing behind an open panel can be hit
+- Home mini player with play and pause: going home keeps the video playing and shrinks it to the mini player, tap it to return to the full player
+- Subscriptions badge updates live as the feed builds, and the mini screen buttons are smaller
 
 ## Disclaimer
 
