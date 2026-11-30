@@ -34,6 +34,10 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Search results open full window, related thumbnails show a loading spinner with the percentage while paused, and Past Reports open over the log text in Logs
 - Autoplay from a full-screen video goes full screen again three seconds into the next video
 - Panels block taps, so nothing behind an open panel can be hit, and the mini screen buttons are smaller
+- Picture-in-picture after a search reports embed errors and reloads the embed once if it has not started in 15 seconds
+- Widget transport buttons show glyphs only on a narrow widget, under 340dp
+- Mic search lands back on the home screen, the app does not open after a voice search
+- Subscriptions, Following, Trending, Live, New Music, the mini player, the YouTube pill, and the AUD and AUTO toggles hide in the picture-in-picture window and come back on exit
 
 ## New illustration art
 
@@ -60,7 +64,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.1.apk** from this repo, or from the website
+1. Download **simpletube-v2.13.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -68,22 +72,12 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.1
+## v2.13
 
-- History illustration fits its page, with a flat red arrow in place of the crayon-looking one
-- Subscriptions feed no longer scrolls you up while it loads, thumbnails never flash 0%, and the feed preloads on launch
-- Home SUBSCRIPTIONS badge shows the live feed count and updates as the feed builds, home FOLLOWING badge shows the full count
-- Player settings: default quality, playback speed, autoplay, and loop
-- Background audio picks the original-language track when a video has several languages
-- Home badges and the queue badge sit on top of their buttons
-- Queue then watch crash fixed with a heap headroom guard: caches clear before playback when the heap is nearly full, and the launch preload and background fetches back off while a video plays
-- Search results open full window like the other panels
-- Related thumbnails show a loading spinner with the percentage while paused
-- Past Reports open over the log text in Logs, from a button between SAVE LOG and COPY DIAGNOSTICS LOG
-- Autoplay from a full-screen video goes full screen again three seconds into the next video
-- All 13 panels block taps, so nothing behind an open panel can be hit
-- Home mini player with play and pause: going home keeps the video playing and shrinks it to the mini player, tap it to return to the full player
-- Subscriptions badge updates live as the feed builds, and the mini screen buttons are smaller
+- Picture-in-picture after a search no longer stalls silently: the player reports embed errors with a log line and a toast, reloads the embed once if it has not started in 15 seconds, and a stale playing flag can no longer mislead the resume guard
+- Widget transport buttons go icons only on a narrow widget: under 340dp, PLAY, NEXT, STOP, and AUD show glyphs only, with the text back on a wider widget
+- Mic search lands back on the home screen: the voice search runs in its own task and closes itself, so the app no longer opens after a mic search
+- Home buttons stay out of the picture-in-picture window: Subscriptions, Following, Trending, Live, New Music, the mini player, the YouTube pill, and the AUD and AUTO toggles hide when PiP opens and come back when it closes
 
 ## Disclaimer
 
