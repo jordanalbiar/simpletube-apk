@@ -46,6 +46,9 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Settings has a Download button with a GitHub icon when an update is available: tap it and the download starts, with live percentage, bytes, and speed below it, and the button stays disabled while it downloads
 - An Install button appears on the right of the Download button once the download finishes, with the version and file size under the row, and both buttons hide after install until a new check finds a newer download
 - TRENDING, LIVE, and NEW MUSIC sit directly under the logo on the front page, with no space between
+- A finished update download never blocks the next one, and installing a version clears its install offer, so a stale install line is gone
+- The controller widget keeps its feed list when resized small, scrollable even if only a row or two fits
+- New launcher icon: a glossy red chemistry tube with a white play triangle and red fluid dripping from the open end, on black
 
 ## New illustration art
 
@@ -72,7 +75,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.16.apk** from this repo, or from the website
+1. Download **simpletube-v2.17.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -80,12 +83,12 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.16
+## v2.17
 
-- Download button with a GitHub icon in Settings when an update is available: tap it and the download starts, with live percentage, bytes downloaded out of total, and speed below it, and the button stays disabled while it downloads
-- Install button on the right of the Download button once the download finishes, with the version and file size under the row: tap it to open the install screen, and it stays there to tap again if install permission had to be granted first
-- Both buttons hide after install, until a new check finds a newer download, and the status line stays as a tappable retry
-- TRENDING, LIVE, and NEW MUSIC sit directly under the logo on the front page, with no space between
+- A finished update download never blocks the next one: if an old finished record is still sitting there, it is cleared and the new download is offered instead
+- Installing a version clears its install offer, so the stale install line is gone on first launch
+- The controller widget keeps its feed list when resized small, scrollable even if only a row or two fits, with the icon-only tabs and compact buttons unchanged
+- New launcher icon: a glossy red chemistry tube with a white play triangle and red fluid dripping from the open end, on black
 
 ## Disclaimer
 
