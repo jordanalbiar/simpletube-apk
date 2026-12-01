@@ -38,6 +38,11 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Widget transport buttons show glyphs only on a narrow widget, under 340dp
 - Mic search lands back on the home screen, the app does not open after a voice search
 - Subscriptions, Following, Trending, Live, New Music, the mini player, the YouTube pill, and the AUD and AUTO toggles hide in the picture-in-picture window and come back on exit
+- Update downloads show live progress, with percentage, bytes, and speed, and the install screen opens when the download finishes
+- Pause and resume buttons read the right way round, the mini player sits above the logo on the home page, and the audio-only card has a FULL PLAYER button to go back to the full player
+- History rows have a Watch Later button next to the favorite heart
+- Shorts toggle in search, subscriptions, and channel feeds, with Shorts hidden by default
+- Favorites has a Shorts tab, with its own empty-state illustration
 
 ## New illustration art
 
@@ -64,7 +69,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.13.apk** from this repo, or from the website
+1. Download **simpletube-v2.15.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -72,12 +77,14 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.13
+## v2.15
 
-- Picture-in-picture after a search no longer stalls silently: the player reports embed errors with a log line and a toast, reloads the embed once if it has not started in 15 seconds, and a stale playing flag can no longer mislead the resume guard
-- Widget transport buttons go icons only on a narrow widget: under 340dp, PLAY, NEXT, STOP, and AUD show glyphs only, with the text back on a wider widget
-- Mic search lands back on the home screen: the voice search runs in its own task and closes itself, so the app no longer opens after a mic search
-- Home buttons stay out of the picture-in-picture window: Subscriptions, Following, Trending, Live, New Music, the mini player, the YouTube pill, and the AUD and AUTO toggles hide when PiP opens and come back when it closes
+- Shorts toggle in search, subscriptions, and channel feeds: Shorts are hidden by default, tap SHORTS in the sort row to show them, tap again to hide them, with no re-fetch and the state kept across restarts
+- Favorites gets a Shorts tab: a chip between the playlist chips and Watch Later that shows every favorited Short across all playlists, with its own empty-state illustration
+- Update downloads show live progress in Settings, with percentage, bytes downloaded out of total, and speed, and the install screen opens when the download finishes, with no double download and a tappable status line to install after granting permission
+- Pause and resume buttons read the right way round on every player surface
+- The audio-only card sits above the logo on the home page, and a FULL PLAYER button plus taps on the card thumbnail or title take you back to the full-size player
+- History rows show a Watch Later button next to the favorite heart
 
 ## Disclaimer
 
