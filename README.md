@@ -43,6 +43,9 @@ Website: https://jordanalbiar.github.io/simpletube/
 - History rows have a Watch Later button next to the favorite heart
 - Shorts toggle in search, subscriptions, and channel feeds, with Shorts hidden by default
 - Favorites has a Shorts tab, with its own empty-state illustration
+- Settings has a Download button with a GitHub icon when an update is available: tap it and the download starts, with live percentage, bytes, and speed below it, and the button stays disabled while it downloads
+- An Install button appears on the right of the Download button once the download finishes, with the version and file size under the row, and both buttons hide after install until a new check finds a newer download
+- TRENDING, LIVE, and NEW MUSIC sit directly under the logo on the front page, with no space between
 
 ## New illustration art
 
@@ -69,7 +72,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.15.apk** from this repo, or from the website
+1. Download **simpletube-v2.16.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -77,14 +80,12 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.15
+## v2.16
 
-- Shorts toggle in search, subscriptions, and channel feeds: Shorts are hidden by default, tap SHORTS in the sort row to show them, tap again to hide them, with no re-fetch and the state kept across restarts
-- Favorites gets a Shorts tab: a chip between the playlist chips and Watch Later that shows every favorited Short across all playlists, with its own empty-state illustration
-- Update downloads show live progress in Settings, with percentage, bytes downloaded out of total, and speed, and the install screen opens when the download finishes, with no double download and a tappable status line to install after granting permission
-- Pause and resume buttons read the right way round on every player surface
-- The audio-only card sits above the logo on the home page, and a FULL PLAYER button plus taps on the card thumbnail or title take you back to the full-size player
-- History rows show a Watch Later button next to the favorite heart
+- Download button with a GitHub icon in Settings when an update is available: tap it and the download starts, with live percentage, bytes downloaded out of total, and speed below it, and the button stays disabled while it downloads
+- Install button on the right of the Download button once the download finishes, with the version and file size under the row: tap it to open the install screen, and it stays there to tap again if install permission had to be granted first
+- Both buttons hide after install, until a new check finds a newer download, and the status line stays as a tappable retry
+- TRENDING, LIVE, and NEW MUSIC sit directly under the logo on the front page, with no space between
 
 ## Disclaimer
 
