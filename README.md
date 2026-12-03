@@ -57,6 +57,9 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Downloads on Wi-Fi only toggle in Settings: when on, downloads wait on mobile data with a plain Waiting for Wi-Fi status and resume when Wi-Fi returns
 - Copy link at current time at the top of the share window copies the video link with the current playback position as a timestamp
 - Progress bar on thumbnails: a thin red bar along the bottom edge of the thumbnail shows how far through the video you are, from the saved resume position
+- Overlay title and play bar removed for the embed, YouTube's own controls are back: tap the video to pause, its own seek bar, title card, and fullscreen button, no red pause button anywhere for the embed
+- Embed error 101/150 falls back to playing the audio and says so plainly in the status
+- A Load with NSFWYouTube button appears for age-restricted videos, opt-in per video, tap it again to go back to the standard embed
 
 ## New illustration art
 
@@ -83,7 +86,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.30.apk** from this repo, or from the website
+1. Download **simpletube-v2.31.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -91,13 +94,13 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.30
+## v2.31
 
-- HIDE WATCHED switch in the Subscriptions panel hides videos already in Watch History from the feed, and the SUBSCRIPTIONS badge counts only what remains
-- Drag to reorder the queue: long-press a row and drag it up or down, order updates live and persists with the queue, and played grayed items keep their played flag
-- Downloads on Wi-Fi only toggle in Settings: when on, downloads only start and run on Wi-Fi, on mobile data a download waits with a plain Waiting for Wi-Fi status and resumes when Wi-Fi returns
-- Copy link at current time at the top of the share window, above the existing copy URL toggle, copying the video link with the current playback position as a timestamp, no timestamp when the position is under 1 second
-- Progress bar on thumbnails: a thin red bar along the bottom edge of the thumbnail shows how far through the video you are, from the saved resume position, on history, search, queue, feed, and favorites rows alike
+- Overlay title row and play bar removed for the embed: they duplicated YouTube's own title card and the seek landed at the wrong spot, so the embed now uses YouTube's own controls, tap the video to pause and play, its own seek bar, title card, and fullscreen button, no red pause button anywhere for the embed
+- The remote stream VideoView keeps its overlay, it has no YouTube UI of its own
+- Drag to move and pinch zoom are untouched, the paused zoom slider stays and re-anchors to the video's bottom edge now the play bar is gone, the paused card and the Playing from line are untouched
+- Embed error 101/150 falls back to playing the audio through the service and says so plainly in the status, Video can't be embedded, playing audio, other error codes keep the toast
+- A Load with NSFWYouTube button appears for age-restricted videos, opt-in per video, tap it to load the video through NSFWYouTube, tap it again to go back to the standard embed, downloads of restricted videos stay unavailable
 
 ## Disclaimer
 
