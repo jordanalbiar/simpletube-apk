@@ -52,6 +52,11 @@ Website: https://jordanalbiar.github.io/simpletube/
 - PLAY ALL on each Favorites playlist queues the whole playlist in order and starts the first video, replacing the current queue
 - Videos already watched stay in the queue, grayed out and scrolled up out of view, scroll back to see them all, tap one to play it again
 - SAVE AS PLAYLIST in the Queue panel exports the full queue in order, played plus current plus upcoming, as a new Favorites playlist
+- HIDE WATCHED switch in the Subscriptions panel hides videos already in Watch History from the feed, and the badge counts only what remains
+- Drag to reorder the queue: long-press a row and drag it up or down, order updates live and persists with the queue
+- Downloads on Wi-Fi only toggle in Settings: when on, downloads wait on mobile data with a plain Waiting for Wi-Fi status and resume when Wi-Fi returns
+- Copy link at current time at the top of the share window copies the video link with the current playback position as a timestamp
+- Progress bar on thumbnails: a thin red bar along the bottom edge of the thumbnail shows how far through the video you are, from the saved resume position
 
 ## New illustration art
 
@@ -78,7 +83,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.29.apk** from this repo, or from the website
+1. Download **simpletube-v2.30.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -86,11 +91,13 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.29
+## v2.30
 
-- PLAY ALL on each Favorites playlist queues the whole playlist in order and starts the first video, replacing the current queue
-- Videos already watched stay in the queue, grayed out and scrolled up out of view, scroll back to see them all, tap one to play it again
-- SAVE AS PLAYLIST in the Queue panel exports the full queue in order, played plus current plus upcoming, as a new Favorites playlist, with the name asked in a dialog prefilled Queue, and a queue longer than 500 exports the first 500
+- HIDE WATCHED switch in the Subscriptions panel hides videos already in Watch History from the feed, and the SUBSCRIPTIONS badge counts only what remains
+- Drag to reorder the queue: long-press a row and drag it up or down, order updates live and persists with the queue, and played grayed items keep their played flag
+- Downloads on Wi-Fi only toggle in Settings: when on, downloads only start and run on Wi-Fi, on mobile data a download waits with a plain Waiting for Wi-Fi status and resumes when Wi-Fi returns
+- Copy link at current time at the top of the share window, above the existing copy URL toggle, copying the video link with the current playback position as a timestamp, no timestamp when the position is under 1 second
+- Progress bar on thumbnails: a thin red bar along the bottom edge of the thumbnail shows how far through the video you are, from the saved resume position, on history, search, queue, feed, and favorites rows alike
 
 ## Disclaimer
 
