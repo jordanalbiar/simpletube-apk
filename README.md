@@ -60,6 +60,15 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Overlay title and play bar removed for the embed, YouTube's own controls are back: tap the video to pause, its own seek bar, title card, and fullscreen button, no red pause button anywhere for the embed
 - Embed error 101/150 falls back to playing the audio and says so plainly in the status
 - A Load with NSFWYouTube button appears for age-restricted videos, opt-in per video, tap it again to go back to the standard embed
+- No zoom while minimized: the video resets to unzoomed when you go home, and drag and pinch are ignored while the mini player is showing
+- Mini player collapse toggle: tap the chevron to shrink the mini player to a mini mini player with just a tiny thumbnail, title, description, time, and a small play and pause button
+- The SimpleTube logo shows below the player while minimized, bare on the black background with no gradient box, whether the video is playing or paused
+- RESUME sits over the video itself when paused on the home screen, centered where the play button is, and the old paused card with the gradient box is gone
+- Spacing between the video player and the TRENDING, LIVE, and NEW MUSIC row, and between the player and the SUBSCRIPTIONS and FOLLOWING row
+- The video picture stays put when you pause and play, anchored to the top of the player slot instead of recentering
+- Tapping the cover widget logo when everything is stopped opens the app to the home page with no video playing
+- Widget text search runs in its own task, so the search window opens alone and closes back to the home screen, the app never opens
+- Widget search results show thumbnails, downloaded with the search so the list shows pictures, not blank boxes
 
 ## New illustration art
 
@@ -86,7 +95,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.31.apk** from this repo, or from the website
+1. Download **simpletube-v2.32.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -94,13 +103,17 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.31
+## v2.32
 
-- Overlay title row and play bar removed for the embed: they duplicated YouTube's own title card and the seek landed at the wrong spot, so the embed now uses YouTube's own controls, tap the video to pause and play, its own seek bar, title card, and fullscreen button, no red pause button anywhere for the embed
-- The remote stream VideoView keeps its overlay, it has no YouTube UI of its own
-- Drag to move and pinch zoom are untouched, the paused zoom slider stays and re-anchors to the video's bottom edge now the play bar is gone, the paused card and the Playing from line are untouched
-- Embed error 101/150 falls back to playing the audio through the service and says so plainly in the status, Video can't be embedded, playing audio, other error codes keep the toast
-- A Load with NSFWYouTube button appears for age-restricted videos, opt-in per video, tap it to load the video through NSFWYouTube, tap it again to go back to the standard embed, downloads of restricted videos stay unavailable
+- No zoom while minimized: the video resets to unzoomed when you go home, and drag and pinch are ignored while the mini player is showing, restoring the full player starts unzoomed
+- Mini player collapse toggle: a chevron on the mini player bar collapses it to a mini mini player row with a tiny thumbnail, title, one-line description, current and total time, and a small play and pause button, AUD and AUTO hide while collapsed, the choice is saved, expanded is the default
+- Logo placement: when minimized with a video picture, the SimpleTube logo shows in the home flow below the player, below the related videos when they are showing and below the player when they are not, bare on the black background with no gradient background box, and it shows whether the video is playing or paused
+- Paused RESUME over the video: when paused on the home screen, the RESUME button sits over the video player itself, centered on the picture at the play button's spot, and the old paused card is gone entirely, no gradient box, no RESUME below the logo
+- Spacing between the video player and the TRENDING, LIVE, and NEW MUSIC row, and between the player and the SUBSCRIPTIONS and FOLLOWING row
+- The video picture stays put on pause and play: the aspect-sized video is anchored to the top of the player slot instead of vertically centered, so its top edge never moves when the related strip and paused card show and hide
+- Cover widget logo tap opens a clean home: when the cover widget shows the logo because everything is stopped, tapping it opens the app to the home page with no video and no autoplay, and when a video is playing or paused the tap still opens the app on that video
+- Widget text search never opens the app: the floating search window runs in its own task, so it opens alone and closes back to the home screen after the search, the results land in the widget list
+- Widget search results show thumbnails: the search downloads each result's thumbnail into the shared cache before refreshing the widget, so the list shows pictures
 
 ## Disclaimer
 
