@@ -69,6 +69,10 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Tapping the cover widget logo when everything is stopped opens the app to the home page with no video playing
 - Widget text search runs in its own task, so the search window opens alone and closes back to the home screen, the app never opens
 - Widget search results show thumbnails, downloaded with the search so the list shows pictures, not blank boxes
+- The SimpleTube logo is bigger and sits below the TRENDING, LIVE, and NEW MUSIC buttons, filling the space down to the bottom bar
+- The minimized video is full aspect ratio at full width, with nothing cut off at the bottom
+- RESUME sits over YouTube's own play button when paused on the home page
+- The Load with NSFWYouTube button now appears for age-restricted videos while minimized too
 
 ## New illustration art
 
@@ -95,7 +99,7 @@ Sleep Timer: stops playback after a set time.
 
 ## Install
 
-1. Download **simpletube-v2.32.apk** from this repo, or from the website
+1. Download **simpletube-v2.33.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -103,17 +107,12 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.32
+## v2.33
 
-- No zoom while minimized: the video resets to unzoomed when you go home, and drag and pinch are ignored while the mini player is showing, restoring the full player starts unzoomed
-- Mini player collapse toggle: a chevron on the mini player bar collapses it to a mini mini player row with a tiny thumbnail, title, one-line description, current and total time, and a small play and pause button, AUD and AUTO hide while collapsed, the choice is saved, expanded is the default
-- Logo placement: when minimized with a video picture, the SimpleTube logo shows in the home flow below the player, below the related videos when they are showing and below the player when they are not, bare on the black background with no gradient background box, and it shows whether the video is playing or paused
-- Paused RESUME over the video: when paused on the home screen, the RESUME button sits over the video player itself, centered on the picture at the play button's spot, and the old paused card is gone entirely, no gradient box, no RESUME below the logo
-- Spacing between the video player and the TRENDING, LIVE, and NEW MUSIC row, and between the player and the SUBSCRIPTIONS and FOLLOWING row
-- The video picture stays put on pause and play: the aspect-sized video is anchored to the top of the player slot instead of vertically centered, so its top edge never moves when the related strip and paused card show and hide
-- Cover widget logo tap opens a clean home: when the cover widget shows the logo because everything is stopped, tapping it opens the app to the home page with no video and no autoplay, and when a video is playing or paused the tap still opens the app on that video
-- Widget text search never opens the app: the floating search window runs in its own task, so it opens alone and closes back to the home screen after the search, the results land in the widget list
-- Widget search results show thumbnails: the search downloads each result's thumbnail into the shared cache before refreshing the widget, so the list shows pictures
+- Logo bigger below the discovery row: the logo moves below the TRENDING, LIVE, and NEW MUSIC buttons and fills the space down to the bottom bar, bigger, bare on the black background, same show rules as before
+- Minimized video full aspect ratio: the home player sizes to the full width height for the video's aspect instead of the fixed 200dp, and the aspect is recomputed whenever the player size changes, so the picture fills the width with nothing cut off at the bottom; Shorts keep their tall sizing
+- RESUME over YouTube's play button: the RESUME button is positioned on the video picture itself, shifted down to cover YouTube's own play triangle when paused on the home page
+- NSFW button while minimized: the Load with NSFWYouTube button now shows over the minimized player when the video is known age-restricted, and the age limit is checked on the main play path too, so the option appears before the embed loads
 
 ## Disclaimer
 
