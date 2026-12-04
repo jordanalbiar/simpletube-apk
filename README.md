@@ -75,6 +75,7 @@ SimpleTube for Linux is a separate desktop version, v1.0.1 as an AppImage: https
 - The minimized video is full aspect ratio at full width, with nothing cut off at the bottom
 - RESUME sits over YouTube's own play button when paused on the home page
 - The Load with NSFWYouTube button now appears for age-restricted videos while minimized too
+- Search and the home discovery feed no longer crash on Android 10, 11, and 12: the video lookup library used a method that only exists from Android 13 on, and it now uses the older method on those devices instead
 
 ## New illustration art
 
@@ -125,7 +126,7 @@ Favorite Shorts, empty: Shorts you heart get their own tab, so they never mix in
 
 ## Install
 
-1. Download **simpletube-v2.33.apk** from this repo, or from the website
+1. Download **simpletube-v2.34.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -133,12 +134,9 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.33
+## v2.34
 
-- Logo bigger below the discovery row: the logo moves below the TRENDING, LIVE, and NEW MUSIC buttons and fills the space down to the bottom bar, bigger, bare on the black background, same show rules as before
-- Minimized video full aspect ratio: the home player sizes to the full width height for the video's aspect instead of the fixed 200dp, and the aspect is recomputed whenever the player size changes, so the picture fills the width with nothing cut off at the bottom; Shorts keep their tall sizing
-- RESUME over YouTube's play button: the RESUME button is positioned on the video picture itself, shifted down to cover YouTube's own play triangle when paused on the home page
-- NSFW button while minimized: the Load with NSFWYouTube button now shows over the minimized player when the video is known age-restricted, and the age limit is checked on the main play path too, so the option appears before the embed loads
+- Android 10, 11, and 12 crash fix: search and the home discovery feed crashed on those devices because the video lookup library called a method that only exists from Android 13 on. The library now checks the Android version at runtime and uses the older method on devices below Android 13, while newer devices keep the exact same call as before
 
 ## Disclaimer
 
