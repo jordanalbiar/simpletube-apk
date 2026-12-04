@@ -8,6 +8,8 @@ Optimized for the Motorola Razr and Android 16.
 
 Website: https://jordanalbiar.github.io/simpletube/
 
+SimpleTube for Linux is a separate desktop version, v1.0.1 as an AppImage: https://github.com/jordanalbiar/simpletube-linux
+
 ![The SimpleTube website](simpletube-shot-hero.png)
 
 ## How it works
@@ -45,7 +47,7 @@ Website: https://jordanalbiar.github.io/simpletube/
 - Favorites has a Shorts tab, with its own empty-state illustration
 - Settings has a Download button with a GitHub icon when an update is available: tap it and the download starts, with live percentage, bytes, and speed below it, and the button stays disabled while it downloads
 - An Install button appears on the right of the Download button once the download finishes, with the version and file size under the row, and both buttons hide after install until a new check finds a newer download
-- TRENDING, LIVE, and NEW MUSIC sit directly under the logo on the front page, with no space between
+- TRENDING, LIVE, and NEW MUSIC sit above the logo on the front page, not under it
 - A finished update download never blocks the next one, and installing a version clears its install offer, so a stale install line is gone
 - The controller widget keeps its feed list when resized small, scrollable even if only a row or two fits
 - New launcher icon: a glossy red chemistry tube with a white play triangle and red fluid dripping from the open end, on black
@@ -87,6 +89,30 @@ Audio Only: plays just the sound, with no video.
 ![Sleep timer banner](sleep-timer-banner.webp)
 
 Sleep Timer: stops playback after a set time.
+
+![Downloads, empty](downloads_empty.webp)
+
+Downloads, empty: nothing saved yet. Finished downloads land here with size and date, ready to play offline.
+
+![Queue, empty](queue_empty.webp)
+
+Queue, empty: tap Q on any video to line it up. When one ends, the next starts on its own.
+
+![Favorites, empty](favorites_empty.webp)
+
+Favorites, empty: heart anything to save it to a playlist that stays until you remove it.
+
+![Watch history, empty](watch_history_empty.webp)
+
+Watch history, empty: the last 50 plays land here, with how many times each one was watched.
+
+![Subscriptions, empty](subscriptions_empty.webp)
+
+Subscriptions, empty: follow a channel and its newest videos land in the feed, newest first.
+
+![Favorite Shorts, empty](favorite_shorts_empty.webp)
+
+Favorite Shorts, empty: Shorts you heart get their own tab, so they never mix into the long videos.
 
 
 ## The app
