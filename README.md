@@ -76,6 +76,7 @@ SimpleTube for Linux is a separate desktop version, v1.0.1 as an AppImage: https
 - RESUME sits over YouTube's own play button when paused on the home page
 - The Load with NSFWYouTube button now appears for age-restricted videos while minimized too
 - Search and the home discovery feed no longer crash on Android 10, 11, and 12: the video lookup library used a method that only exists from Android 13 on, and it now uses the older method on those devices instead
+- Search works on Android 10, 11, and 12: the build now backports the newer library calls those devices were missing, so a search no longer crashes partway through the results
 
 ## New illustration art
 
@@ -126,7 +127,7 @@ Favorite Shorts, empty: Shorts you heart get their own tab, so they never mix in
 
 ## Install
 
-1. Download **simpletube-v2.34.apk** from this repo, or from the website
+1. Download **simpletube-v2.35.apk** from this repo, or from the website
 2. Open the APK on your Android phone and allow installs from unknown sources when asked
 3. Install it right over your current version. Your queue, favorites, and downloads carry over
 
@@ -134,9 +135,9 @@ Requires Android 8 or newer. It is not on the Play Store. Optimized for the Moto
 
 ![Download SimpleTube](simpletube-shot-download.png)
 
-## v2.34
+## v2.35
 
-- Android 10, 11, and 12 crash fix: search and the home discovery feed crashed on those devices because the video lookup library called a method that only exists from Android 13 on. The library now checks the Android version at runtime and uses the older method on devices below Android 13, while newer devices keep the exact same call as before
+- Tablet search crash fix, second round: v2.34 fixed the first crash, but searching on Android 10, 11, and 12 still crashed partway through the results, because the video lookup library also used newer calls that only exist from Android 13 on. The build now backports those calls to older devices at build time, so search and the home discovery feed work on Android 10, 11, and 12. One honest limit: importing a Takeout CSV on a device below Android 13 can still crash, that one call is not covered by the backport
 
 ## Disclaimer
 
